@@ -478,7 +478,7 @@ print(f"""
 
 # ============================================================
 # 补充：阈值敏感性分析
-# 面试准备：不同阈值下 Precision / Recall / 覆盖率对比
+# 不同阈值下 Precision / Recall / 覆盖率对比
 # ============================================================
 
 print("\n" + "=" * 60)
@@ -521,7 +521,7 @@ for thresh in thresholds:
     })
     print(f"{thresh:<8.2f}{coverage:<16.1%}{precision:<12.1%}{recall:<10.1%}{f1:<8.3f}{note}")
 
-print("\n面试核心数据点：")
+print("\n核心数据点：")
 print(f"  阈值 0.60：Precision {results[5]['precision']:.1%}  Recall {results[5]['recall']:.1%}  覆盖 {results[5]['coverage']:.1%} → 高Recall，适合不想错过付费用户")
 print(f"  阈值 0.75：Precision {results[7]['precision']:.1%}  Recall {results[7]['recall']:.1%}  覆盖 {results[7]['coverage']:.1%} → 均衡，适合控制打扰率")
 print(f"\n业务决策建议：")
