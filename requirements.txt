@@ -1,0 +1,8 @@
+# AIGC 平台付费倾向预测模型
+# Python 3.8+
+
+numpy>=1.21.0
+pandas>=1.3.0
+lightgbm>=3.3.0
+scikit-learn>=1.0.0
+matplotlib>=3.4.0
