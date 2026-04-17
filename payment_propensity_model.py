@@ -430,7 +430,7 @@ ax4.set_ylim([0, min(1.0, level_stats['mean'].max() * 1.3)])
 ax4.grid(True, alpha=0.3, axis='y')
 
 plt.tight_layout()
-plt.savefig('/mnt/user-data/outputs/model_evaluation_report.png',
+plt.savefig('model_evaluation_report.png',
             dpi=150, bbox_inches='tight')
 print("    可视化报告已保存")
 
